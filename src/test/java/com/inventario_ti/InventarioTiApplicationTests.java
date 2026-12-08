@@ -1,4 +1,4 @@
-package com.inventario_ti;
+package com.inventario.ti;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
