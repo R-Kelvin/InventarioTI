@@ -1,0 +1,13 @@
+.git
+.gitignore
+.idea
+.vscode
+.env
+*.iml
+target/*
+!target/inventario-ti-0.0.1-SNAPSHOT.jar
+src
+.mvn
+mvnw
+mvnw.cmd
+README.md
